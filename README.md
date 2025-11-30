@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio - Andrés Di Camillo
 
-## Getting Started
+Portfolio personal desarrollado con Next.js, React, TypeScript, Material UI y next-intl para soporte multiidioma (inglés/español).
 
-First, run the development server:
+## 🚀 Características
+
+- ⚡ Next.js 16 con App Router
+- 🎨 Material UI con tema oscuro personalizado
+- 🌍 Internacionalización (i18n) con inglés y español
+- ✨ Animaciones con Framer Motion
+- 📱 Diseño responsive
+- 🎯 TypeScript para type safety
+- 🧹 Prettier y ESLint configurados
+
+## 📦 Instalación
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Scripts Disponibles
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Desarrollo
+npm run dev          # Inicia el servidor de desarrollo
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Build
+npm run build        # Construye la aplicación para producción
+npm run start        # Inicia el servidor de producción
 
-## Learn More
+# Code Quality
+npm run lint         # Verifica errores de ESLint
+npm run lint:fix     # Corrige automáticamente errores de ESLint
+npm run format       # Formatea el código con Prettier
+npm run format:check # Verifica el formato sin modificar archivos
+npm run type-check   # Verifica tipos de TypeScript
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Formateo Automático
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+El proyecto está configurado para formatear automáticamente el código:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### VS Code
 
-## Deploy on Vercel
+- **Formateo al guardar**: Activado automáticamente
+- **ESLint fix al guardar**: Se ejecuta automáticamente
+- **Extensiones recomendadas**: Se sugieren al abrir el proyecto
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Pre-commit Hooks
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Husky + lint-staged**: Ejecuta Prettier y ESLint antes de cada commit
+- Solo formatea los archivos que se van a commitear
+
+## 🌐 Idiomas
+
+- Inglés (predeterminado): `/en`
+- Español: `/es`
+
+## 📁 Estructura del Proyecto
+
+```
+src/
+├── app/
+│   ├── [locale]/          # Rutas internacionalizadas
+│   │   ├── about/
+│   │   ├── contact/
+│   │   ├── experience/
+│   │   ├── projects/
+│   │   └── page.tsx
+│   └── layout.tsx
+├── components/            # Componentes reutilizables
+├── i18n/                  # Configuración de internacionalización
+└── middleware.ts          # Middleware para i18n
+
+messages/
+├── en.json               # Traducciones en inglés
+└── es.json               # Traducciones en español
+```
+
+## 🛠️ Tecnologías
+
+- **Next.js 16** - Framework React
+- **React 19** - Biblioteca UI
+- **TypeScript** - Tipado estático
+- **Material UI** - Componentes UI
+- **Framer Motion** - Animaciones
+- **next-intl** - Internacionalización
+- **ESLint** - Linter
+- **Prettier** - Formateador de código
+- **Husky** - Git hooks
+- **lint-staged** - Lint en archivos staged
+
+## 📝 Licencia
+
+Este proyecto es privado.

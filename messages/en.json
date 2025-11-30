@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "home": {
+    "title": "Hello, I'm Andrés Di Camillo.",
+    "subtitle": "Full Stack Developer",
+    "description": "Software developer since 2006, specialized in React, Next.js and Node.js. I've worked on projects ranging from real estate platforms to logistics systems and blockchain applications. I build end-to-end digital products: from architecture design to the final user experience.",
+    "viewProjects": "View projects",
+    "viewExperience": "View experience",
+    "contact": "Contact",
+    "mainStack": "Main stack:"
+  },
+  "about": {
+    "title": "About me",
+    "intro": "I'm Andrés José Di Camillo, a Full Stack developer with over 18 years of experience. I started my career in 2006 as a PHP developer while still in school. Over the years, I evolved into a Full Stack and Frontend Developer, working on hybrid mobile applications, API integrations, and modern web platforms.",
+    "intro2": "I'm a technology enthusiast and detail-oriented Full Stack Developer. I enjoy building clean, reliable, and intuitive user experiences. With years of hands-on experience, I've developed cross-browser applications, scalable frontends, and secure integrations across different industries.",
+    "specialties": "Specialties",
+    "specialtiesDesc": "I specialize in building end-to-end products: from frontend focused on user experience and performance, to backend and infrastructure (AWS, Linux servers, CI/CD). I've worked on projects ranging from real estate platforms to logistics systems and blockchain traceability.",
+    "moreAbout": "More about me",
+    "moreAboutDesc": "Besides programming, I enjoy progressive electronic music as a DJ, play competitive soccer, and like to optimize everything: from my training to my investments. I live in San Isidro, Buenos Aires, and work primarily remotely for global companies."
+  },
+  "experience": {
+    "title": "Experience"
+  },
+  "projects": {
+    "title": "Projects",
+    "portfolio": {
+      "title": "Personal portfolio",
+      "description": "Site built with Next.js and TypeScript to showcase my career, projects, and way of working."
+    },
+    "edebafutbol": {
+      "title": "EDEBA Fútbol - Tournament Management Platform",
+      "description": "Full-stack web platform developed in PHP for organizing and managing football 8 tournaments in +30 and +40 categories. The system allows teams to register for tournaments held on Tuesdays and Saturdays in various locations (San Martín, Villa Urquiza, Saavedra). Features include tournament information, live standings, historical statistics, top scorers, team management, and news updates. Built with PHP, MySQL, and custom CMS functionality."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "description": "If you want to talk about an opportunity, a project, or just connect, you can write to me:",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location"
+  },
+  "jobs": {
+    "sonder": {
+      "role": "Frontend Engineer",
+      "company": "Sonder",
+      "period": "2024 – Present",
+      "location": "Remote",
+      "description": "Improved guest pre-arrival experience by optimizing identification and check-in flows. Built internal tools from scratch for the Trust & Safety team, improving operational and compliance processes."
+    },
+    "jointly": {
+      "role": "Frontend Developer",
+      "company": "Jointly",
+      "period": "August 2020 – 2024",
+      "location": "Remote",
+      "description": "Joined at an early stage of the product to develop a real estate platform for buying, selling, and renting properties. Contributed to new features, UI consistency, and frontend architecture decisions."
+    },
+    "opus9": {
+      "role": "Full Stack Developer",
+      "company": "Opus9",
+      "period": "July 2019 – 2020",
+      "location": "Remote",
+      "description": "Returned to the team to continue platform development and introduce new features. Helped expand the system by building the new TMS for shippers and carriers."
+    },
+    "azumo": {
+      "role": "Full Stack Developer",
+      "company": "Azumo",
+      "period": "June 2018 – June 2019",
+      "location": "Remote",
+      "description": "Worked across multiple accounts as a Full Stack Developer, leading small teams and delivering end-to-end features. Built applications using React and blockchain integrations for certification and wine traceability platforms."
+    },
+    "esaurio": {
+      "role": "Full Stack Developer",
+      "company": "E-Saurio",
+      "period": "January 2016 – March 2016",
+      "location": "Argentina",
+      "description": "Developed mobile applications and SPAs for various clients. Managed publishing workflows for App Store and Play Store."
+    },
+    "121ecommerce": {
+      "role": "Full Stack Developer",
+      "company": "121eCommerce LLC",
+      "period": "June 2015 – July 2016",
+      "location": "Remote",
+      "description": "Member of the Argentina development team. Led frontend development tasks, including Magento installations, custom extensions, server setups, and data migration."
+    },
+    "zenith": {
+      "role": "Full Stack Developer",
+      "company": "Zenith Sistemas",
+      "period": "March 2014 – March 2015",
+      "location": "Remote",
+      "description": "Worked for North American Power, building and maintaining web systems related to renewable energy services."
+    },
+    "freelance": {
+      "role": "Full Stack Developer",
+      "company": "Freelance",
+      "period": "January 2012 – March 2013",
+      "location": "Argentina",
+      "description": "Developed a complete tournament management system used on several sports websites. Built custom e-commerce and various client websites for SMEs."
+    },
+    "adverit": {
+      "role": "Full Stack Developer",
+      "company": "Adverit SRL",
+      "period": "February 2010 – January 2012",
+      "location": "Argentina",
+      "description": "Built PHP applications with MySQL, including CMS solutions and integrations with Facebook/Twitter APIs. Delivered weekly iterations and new features for enterprise clients."
+    },
+    "crossingnet1": {
+      "role": "Full Stack Developer",
+      "company": "CrossingNet",
+      "period": "February 2009 – June 2010",
+      "location": "Argentina",
+      "description": "Developed a content and business management system for the Asociación de Criadores de Caballos Criollos, enabling administrators to manage pedigrees and sales."
+    },
+    "ibm": {
+      "role": "Tivoli Support",
+      "company": "IBM",
+      "period": "January 2008 – January 2009",
+      "location": "Argentina",
+      "description": "Worked on installation, configuration, and custom sensor programming for IBM TADDM to discover network devices and configurations."
+    },
+    "crossingnet2": {
+      "role": "PHP Developer",
+      "company": "CrossingNet",
+      "period": "February 2006 – November 2008",
+      "location": "Argentina",
+      "description": "My first professional development role. Built websites, CMS tools, and a mass-emailing system for client campaigns."
+    }
+  }
+}
