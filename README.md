@@ -1,62 +1,62 @@
-# Portfolio - Andrés Di Camillo
+# Portfolio – Andrés Di Camillo
 
-Portfolio personal desarrollado con Next.js, React, TypeScript, Material UI y next-intl para soporte multiidioma (inglés/español).
+Personal portfolio built with Next.js, React, TypeScript, Material UI, and next-intl for multi-language support (English/Spanish).
 
-## 🚀 Características
+## 🚀 Features
 
-- ⚡ Next.js 16 con App Router
-- 🎨 Material UI con tema oscuro personalizado
-- 🌍 Internacionalización (i18n) con inglés y español
-- ✨ Animaciones con Framer Motion
-- 📱 Diseño responsive
-- 🎯 TypeScript para type safety
-- 🧹 Prettier y ESLint configurados
+- ⚡ **Next.js 16 with App Router**
+- 🎨 **Material UI** with a custom dark theme
+- 🌍 **Internationalization (i18n)** with English and Spanish
+- ✨ **Framer Motion** animations
+- 📱 **Responsive design** for mobile, tablet, and desktop
+- 🎯 **TypeScript** for type safety
+- 🧹 **Prettier and ESLint** preconfigured
 
-## 📦 Instalación
+## 📦 Installation
 
 ```bash
 npm install
 ```
 
-## 🛠️ Scripts Disponibles
+## 🛠️ Available Scripts
 
 ```bash
-# Desarrollo
-npm run dev          # Inicia el servidor de desarrollo
+# Development
+npm run dev          # Start the development server
 
 # Build
-npm run build        # Construye la aplicación para producción
-npm run start        # Inicia el servidor de producción
+npm run build        # Build the app for production
+npm run start        # Start the production server
 
 # Code Quality
-npm run lint         # Verifica errores de ESLint
-npm run lint:fix     # Corrige automáticamente errores de ESLint
-npm run format       # Formatea el código con Prettier
-npm run format:check # Verifica el formato sin modificar archivos
-npm run type-check   # Verifica tipos de TypeScript
+npm run lint         # Run ESLint
+npm run lint:fix     # Automatically fix ESLint issues
+npm run format       # Format code with Prettier
+npm run format:check # Check formatting without writing files
+npm run type-check   # Run TypeScript type checking
 ```
 
-## 🎨 Formateo Automático
+## 🎨 Automatic Formatting
 
-El proyecto está configurado para formatear automáticamente el código:
+This project is configured for automatic code formatting:
 
 ### VS Code
 
-- **Formateo al guardar**: Activado automáticamente
-- **ESLint fix al guardar**: Se ejecuta automáticamente
-- **Extensiones recomendadas**: Se sugieren al abrir el proyecto
+- **Format on save**: Enabled by default
+- **ESLint fix on save**: Runs automatically
+- **Recommended extensions**: Suggested when opening the project
 
 ### Pre-commit Hooks
 
-- **Husky + lint-staged**: Ejecuta Prettier y ESLint antes de cada commit
-- Solo formatea los archivos que se van a commitear
+- **Husky + lint-staged**: Run Prettier and ESLint before each commit
+- Only format and lint staged files
 
-## 🌐 Idiomas
+## 🌐 Languages
 
-- Inglés (predeterminado): `/en`
-- Español: `/es`
+- English (default): `/en`
+- Spanish: `/es`
 
-## 📁 Estructura del Proyecto
+## 📁 Project Structure
 
 ```
 src/
@@ -68,28 +68,28 @@ src/
 │   │   ├── projects/
 │   │   └── page.tsx
 │   └── layout.tsx
-├── components/            # Componentes reutilizables
-├── i18n/                  # Configuración de internacionalización
-└── middleware.ts          # Middleware para i18n
+├── components/            # Reusable components
+├── i18n/                  # Internationalization setup
+└── middleware.ts          # i18n middleware
 
 messages/
-├── en.json               # Traducciones en inglés
-└── es.json               # Traducciones en español
+├── en.json               # English translations
+└── es.json               # Spanish translations
 ```
 
-## 🛠️ Tecnologías
+## 🛠️ Tech Stack
 
-- **Next.js 16** - Framework React
-- **React 19** - Biblioteca UI
-- **TypeScript** - Tipado estático
-- **Material UI** - Componentes UI
-- **Framer Motion** - Animaciones
-- **next-intl** - Internacionalización
-- **ESLint** - Linter
-- **Prettier** - Formateador de código
-- **Husky** - Git hooks
-- **lint-staged** - Lint en archivos staged
+- **Next.js 16** – React framework
+- **React 19** – UI library
+- **TypeScript** – Static typing
+- **Material UI** – UI components
+- **Framer Motion** – Animations
+- **next-intl** – Internationalization
+- **ESLint** – Linting
+- **Prettier** – Code formatting
+- **Husky** – Git hooks
+- **lint-staged** – Linting staged files
 
-## 📝 Licencia
+## 📝 License
 
-Este proyecto es privado.
+This project is private.
