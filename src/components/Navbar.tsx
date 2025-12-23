@@ -64,7 +64,7 @@ export default function Navbar() {
                 }}
               >
                 <span className="bracket">{"<"}</span>
-                Andrés Di Camillo
+                ADC
                 <span className="bracket">{"/>"}</span>
               </Typography>
             </motion.div>
@@ -98,8 +98,14 @@ export default function Navbar() {
                       transition: "all 0.2s ease",
                       boxShadow: active ? "0 4px 6px -1px rgba(56, 189, 248, 0.3)" : "none",
                     }}
+                    aria-label={link.label}
                   >
-                    {link.label}
+                    <Box
+                      component="span"
+                      sx={{ display: { xs: "none", sm: "none", md: "inline" } }}
+                    >
+                      {link.label}
+                    </Box>
                   </Button>
                 </Link>
               );
